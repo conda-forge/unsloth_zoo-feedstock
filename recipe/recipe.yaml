@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: unsloth_zoo
-  version: "2026.12.13"
+  version: "2026.12.14"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/${{ name[0] }}/${{ name }}/unsloth_zoo-${{ version }}.tar.gz
-  sha256: eb71234845d1270bac51c2ad860995ba4f1c12f1720810c5c2e6e4784dcdab09
+  sha256: 825e53959e533798be7c5f01c8d53e5cfc1263c300d081b1cadc6bd1d05d9b54
 
 build:
   number: 0
